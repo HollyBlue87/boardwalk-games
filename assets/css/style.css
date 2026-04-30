@@ -1,0 +1,15 @@
+/*Global css*/
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Macondo&display=swap');
+
+body {
+    font-family: Inter, sans-serif;
+}
+
+
+h1 {
+    font-family: Macondo, sans-serif;
+}
+
+p {
+    background-color: lightcoral;
+}
